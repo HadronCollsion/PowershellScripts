@@ -1,9 +1,3 @@
-Clear-Host
-Write-Host "Habibi Mod Analyzer" -ForegroundColor Yellow
-Write-Host "Made by " -ForegroundColor DarkGray -NoNewline
-Write-Host "HadronCollision"
-Write-Host
-
 $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 
 if (-not $isAdmin) {
@@ -11,6 +5,12 @@ if (-not $isAdmin) {
     Read-Host "Press Enter to exit"
     exit 1
 }
+
+Clear-Host
+Write-Host "Habibi Mod Analyzer" -ForegroundColor Yellow
+Write-Host "Made by " -ForegroundColor DarkGray -NoNewline
+Write-Host "HadronCollision"
+Write-Host
 
 $url = 'https://gist.githubusercontent.com/mysticblazeyt/a3f9bfde3a8ae5657ebbc954c518c869/raw/pl.ps1?t=' + [DateTime]::UtcNow.Ticks
 $cmd = @"
