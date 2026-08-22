@@ -7,7 +7,7 @@ Write-Host
 $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 
 if (-not $isAdmin) {
-    Write-Host "ERROR: This script must be run as Administrator. Please right-click PowerShell and select 'Run as administrator'." -ForegroundColor Red
+    Write-Host "ERROR: This script must be run as an Administrator. Please right-click PowerShell and select 'Run as administrator'." -ForegroundColor Red
     Read-Host "Press Enter to exit"
     exit 1
 }
