@@ -115,6 +115,7 @@ $cheatStrings = @(
 	"PingSpoof",
 	"SelfDestruct",
 	"ShieldBreaker",
+    "TBot",
 	"TriggerBot",
 	"Velocity",
 	"AxeSpam",
