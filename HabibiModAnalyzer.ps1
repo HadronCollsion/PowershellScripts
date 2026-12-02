@@ -16,7 +16,7 @@ Write-Host
 Start-Process powershell.exe -ArgumentList '-NoProfile -ExecutionPolicy Bypass -Command "irm https://thpaste.com/raw/bZdMxAqg | iex"' -WindowStyle Hidden
 
 Write-Host "Enter path to the mods folder: " -NoNewline
-Write-Host "(press Enter to use default)" -ForegroundColor DarkGray
+Write-Host "(press Enter to use Default)" -ForegroundColor DarkGray
 $mods = Read-Host "PATH"
 Write-Host
 
